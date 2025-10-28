@@ -1,0 +1,8 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.content {
+  width: 100%;
+  overflow-y: auto;
+}
